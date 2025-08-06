@@ -1,0 +1,53 @@
+@import "./metronic/vendors/keenicons/duotone/style.css";
+@import "./metronic/vendors/keenicons/filled/style.css";
+@import "./metronic/vendors/keenicons/solid/style.css";
+@import "./metronic/vendors/keenicons/outline/style.css";
+@import "./metronic/css/styles.css";
+
+/* React toastify css */
+@import 'react-toastify/dist/ReactToastify.css';
+
+#__next {
+    display: contents;
+}
+
+input:-webkit-autofill {
+    box-shadow: 0 0 0px 1000px var(--tw-light-active) inset;
+    -webkit-box-shadow: 0 0 0px 1000px var(--tw-light-active) inset;
+    -webkit-text-fill-color: var(--tw-gray-700); 
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Optional: Handle hover, focus, and active states */
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+    box-shadow: 0 0 0px 1000px var(--tw-light-active) inset;
+    -webkit-box-shadow: 0 0 0px 1000px var(--tw-light-active) inset;
+    -webkit-text-fill-color: var(--tw-gray-700);
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+input:-webkit-autofill + label, input:not(:placeholder-shown) + label {
+  transform: translateY(-0.5rem) scale(0.85);
+  background: var(--tw-card-background-color);
+}
+
+/* Browser Autofill Issue */
+
+/* input:-webkit-autofill + label {
+  transform: translateY(-0.5rem) scale(0.85);
+  background: var(--tw-card-background-color);
+} */
